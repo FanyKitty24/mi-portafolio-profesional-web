@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stephany Salas | Portafolio Profesional</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Separado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header y Navegación -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">Stephany</span><span class="logo-accent">.Salas</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-es="Inicio" data-en="Home">Inicio</a></li>
+                    <li><a href="#about" class="nav-link" data-es="Acerca de Mí" data-en="About Me">Acerca de Mí</a></li>
+                    <li><a href="#education" class="nav-link" data-es="Educación" data-en="Education">Educación</a></li>
+                    <li><a href="#skills" class="nav-link" data-es="Habilidades" data-en="Skills">Habilidades</a></li>
+                    <li><a href="#projects" class="nav-link" data-es="Proyectos" data-en="Projects">Proyectos</a></li>
+                    <li><a href="#contact" class="nav-link" data-es="Contacto" data-en="Contact">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-controls">
+                <!-- Botón de Modo Oscuro -->
+                <button id="theme-toggle" class="icon-btn" aria-label="Cambiar Tema">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                
+                <!-- Botón de Idioma -->
+                <button id="lang-toggle" class="lang-btn" aria-label="Cambiar Idioma">
+                    <span class="lang-code">EN</span>
+                </button>
+
+                <!-- Menú Hamburguesa Móvil -->
+                <button id="mobile-menu-toggle" class="hamburger" aria-label="Abrir Menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Inicio / Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge" data-es="Desarrolladora de Software" data-en="Software Engineer">Desarrolladora de Software</span>
+                <h1 class="hero-title">
+                    <span data-es="Hola, soy" data-en="Hello, I'm">Hola, soy</span> <br>
+                    <span class="highlight-text">Stephany Salas</span>
+                </h1>
+                <p class="hero-description" data-es="Especializada en desarrollo web integral (Full-Stack), aplicaciones móviles y arquitectura de bases de datos. Apasionada por crear soluciones digitales eficientes, funcionales y atractivas." data-en="Specialized in full-stack web development, mobile applications, and database architecture. Passionate about creating efficient, functional, and attractive digital solutions.">
+                    Especializada en desarrollo web integral (Full-Stack), aplicaciones móviles y arquitectura de bases de datos. Apasionada por crear soluciones digitales eficientes, funcionales y atractivas.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" data-es="Ver Portafolio" data-en="View Portfolio">Ver Portafolio</a>
+                    <a href="#contact" class="btn btn-outline" data-es="Contáctame" data-en="Contact Me">Contáctame</a>
+                </div>
+                <div class="social-links-hero">
+                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:stephany.salas@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="profile-frame">
+                    <!-- Reemplazar con la ruta de tu fotografía profesional -->
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop" alt="Fotografía Profesional Stephany Salas" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Acerca de Mí -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-es="Acerca de Mí" data-en="About Me">Acerca de Mí</h2>
+            <div class="underline"></div>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3 data-es="Desarrollo Web & Móvil" data-en="Web & Mobile Dev">Desarrollo Web & Móvil</h3>
+                    <p data-es="Diseño e implemento soluciones web adaptativas y aplicaciones híbridas optimizadas utilizando buenas prácticas de ingeniería de software." data-en="I design and implement responsive web solutions and hybrid apps optimized through software engineering best practices.">
+                        Diseño e implemento soluciones web adaptativas y aplicaciones híbridas optimizadas utilizando buenas prácticas de ingeniería de software.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3 data-es="Bases de Datos & Backend" data-en="Databases & Backend">Bases de Datos & Backend</h3>
+                    <p data-es="Construcción de estructuras relacionales en SQL, Data Warehouses y lógica del servidor eficiente en PHP y entornos Node." data-en="Building relational SQL structures, Data Warehouses, and efficient server-side logic in PHP and Node environments.">
+                        Construcción de estructuras relacionales en SQL, Data Warehouses y lógica del servidor eficiente en PHP y entornos Node.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <h3 data-es="Gestión de Proyectos" data-en="Project Management">Gestión de Proyectos</h3>
+                    <p data-es="Trabajo colaborativo mediante metodologías ágiles, control de versiones estructurado en Git/GitHub y seguimiento en Jira." data-en="Collaborative teamwork using agile methodologies, structured Git/GitHub version control, and Jira tracking.">
+                        Trabajo colaborativo mediante metodologías ágiles, control de versiones estructurado en Git/GitHub y seguimiento en Jira.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formación Académica -->
+    <section id="education" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-es="Formación Académica" data-en="Academic Background">Formación Académica</h2>
+            <div class="underline"></div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 - Presente</span>
+                        <h3 data-es="Ingeniería en Desarrollo y Gestión de Software" data-en="B.S. in Software Development & Management">Ingeniería en Desarrollo y Gestión de Software</h3>
+                        <h4>Universidad Tecnológica del Norte de Coahuila (UTNC)</h4>
+                        <p data-es="Especialización en arquitectura de software, seguridad de aplicaciones, integración en la nube y dirección de proyectos tecnológicos." data-en="Specialization in software architecture, application security, cloud integration, and IT project management.">
+                            Especialización en arquitectura de software, seguridad de aplicaciones, integración en la nube y dirección de proyectos tecnológicos.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 - 2024</span>
+                        <h3 data-es="T.S.U. en Tecnologías de la Información (Área Software)" data-en="Associate Degree in Software Technologies">T.S.U. en Tecnologías de la Información (Área Software)</h3>
+                        <h4>Universidad Tecnológica del Norte de Coahuila (UTNC)</h4>
+                        <p data-es="Fundamentos sólidos de programación orientada a objetos, bases de datos relacionales, desarrollo web frontend y backend." data-en="Solid fundamentals in object-oriented programming, relational databases, and full-stack web development.">
+                            Fundamentos sólidos de programación orientada a objetos, bases de datos relacionales, desarrollo web frontend y backend.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades Técnicas y Tecnologías -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-es="Habilidades y Tecnologías" data-en="Skills & Technologies">Habilidades y Tecnologías</h2>
+            <div class="underline"></div>
+
+            <div class="skills-wrapper">
+                <!-- Grid de Tecnologías que Domina -->
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <i class="fa-brands fa-html5 tech-icon"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-brands fa-css3-alt tech-icon"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-brands fa-js tech-icon"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-brands fa-php tech-icon"></i>
+                        <span>PHP</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-solid fa-database tech-icon"></i>
+                        <span>SQL / MySQL</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-brands fa-git-alt tech-icon"></i>
+                        <span>Git / GitHub</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-brands fa-jira tech-icon"></i>
+                        <span>Atlassian Jira</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-solid fa-fire tech-icon"></i>
+                        <span>Firebase</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-brands fa-google tech-icon"></i>
+                        <span>Google Cloud</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-solid fa-cloud-arrow-up tech-icon"></i>
+                        <span>Render</span>
+                    </div>
+                    <div class="tech-card">
+                        <i class="fa-solid fa-mobile-screen tech-icon"></i>
+                        <span>Apache Cordova</span>
+                    </div>
+                </div>
+
+                <!-- Barras de Nivel de Dominio -->
+                <div class="skills-bars">
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <span data-es="Desarrollo Web Frontend (HTML, CSS, JS)" data-en="Frontend Web Dev (HTML, CSS, JS)">Desarrollo Web Frontend (HTML, CSS, JS)</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <span data-es="Backend y PHP / Consultas SQL" data-en="Backend & PHP / SQL Queries">Backend y PHP / Consultas SQL</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <span data-es="Control de Versiones (Git/GitHub) & Jira" data-en="Version Control (Git/GitHub) & Jira">Control de Versiones (Git/GitHub) & Jira</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 88%;"></div></div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <span data-es="Bases de Datos & Data Warehouse" data-en="Databases & Data Warehouse">Bases de Datos & Data Warehouse</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portafolio de Proyectos -->
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title" data-es="Portafolio de Proyectos" data-en="Project Portfolio">Portafolio de Proyectos</h2>
+            <div class="underline"></div>
+
+            <div class="projects-grid">
+                <!-- Proyecto 1 -->
+                <div class="project-card">
+                    <div class="project-img-holder">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=800&auto=format&fit=crop" alt="Proyecto NexusGames">
+                        <span class="project-badge">Web Platform</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>NexusGames</h3>
+                        <p data-es="Plataforma e-commerce interactiva estructurada en 5 módulos operativos colaborativos, gestionada mediante metodología Jira y control de versiones." data-en="Interactive e-commerce web platform organized into 5 collaborative modules, managed via Jira agile flow and Git.">
+                            Plataforma e-commerce interactiva estructurada en 5 módulos operativos colaborativos, gestionada mediante metodología Jira y control de versiones.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML/CSS</span><span>JS</span><span>Jira</span><span>PHP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="project-card">
+                    <div class="project-img-holder">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop" alt="Proyecto Visage360">
+                        <span class="project-badge">Web App</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Visage360</h3>
+                        <p data-es="Aplicación web de asesoría de imagen y estilismo personalizado con arquitectura de ciclos de vida de seguridad e interfaz amigable." data-en="Personalized image advisory web application built with robust security lifecycle practices and clean UX.">
+                            Aplicación web de asesoría de imagen y estilismo personalizado con arquitectura de ciclos de vida de seguridad e interfaz amigable.
+                        </p>
+                        <div class="project-tags">
+                            <span>JavaScript</span><span>CSS3</span><span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="project-card">
+                    <div class="project-img-holder">
+                        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=800&auto=format&fit=crop" alt="Proyecto FitKitchen">
+                        <span class="project-badge">Backend System</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>FitKitchen</h3>
+                        <p data-es="Aplicación web interactiva de cocina que integra backend en PHP con temporizadores automatizados sincronizados con estados de la base de datos." data-en="Interactive culinary web app incorporating a PHP backend with automated cooking timers linked to web app states.">
+                            Aplicación web interactiva de cocina que integra backend en PHP con temporizadores automatizados sincronizados con estados de la base de datos.
+                        </p>
+                        <div class="project-tags">
+                            <span>PHP</span><span>MySQL</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 4 -->
+                <div class="project-card">
+                    <div class="project-img-holder">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop" alt="Proyecto Gothic Beauty Dashboard">
+                        <span class="project-badge">Data Warehouse</span>
+                    </div>
+                    <div class="project-content">
+                        <h3>Gothic Analytics Dashboard</h3>
+                        <p data-es="Data Warehouse y Dashboard interactivo de visualización de métricas y transformaciones de datos con estética visual gótica personalizada." data-en="Data Warehouse and metrics visualization dashboard featuring a custom gothic dark visual interface.">
+                            Data Warehouse y Dashboard interactivo de visualización de métricas y transformaciones de datos con estética visual gótica personalizada.
+                        </p>
+                        <div class="project-tags">
+                            <span>SQL</span><span>Dashboard</span><span>ETL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información de Contacto, Mapa y Formulario -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-es="Contacto" data-en="Contact Me">Contacto</h2>
+            <div class="underline"></div>
+
+            <div class="contact-wrapper">
+                <!-- Info de contacto y Mapa -->
+                <div class="contact-info-col">
+                    <h3 data-es="¡Hablemos de tu próximo proyecto!" data-en="Let's talk about your next project!">¡Hablemos de tu próximo proyecto!</h3>
+                    <p data-es="Estoy disponible para colaboraciones, desarrollo de software profesional e internships técnicas." data-en="Available for software development projects, technical collaborations, and engineering roles.">
+                        Estoy disponible para colaboraciones, desarrollo de software profesional e internships técnicas.
+                    </p>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope info-icon"></i>
+                            <div>
+                                <h4 data-es="Correo Electrónico" data-en="Email Address">Correo Electrónico</h4>
+                                <p>stephany.salas.labrada@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot info-icon"></i>
+                            <div>
+                                <h4 data-es="Ubicación" data-en="Location">Ubicación</h4>
+                                <p>Piedras Negras, Coahuila, México</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-graduation-cap info-icon"></i>
+                            <div>
+                                <h4 data-es="Institución" data-en="Institution">Institución</h4>
+                                <p>Universidad Tecnológica del Norte de Coahuila</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Redes Sociales -->
+                    <div class="social-box">
+                        <h4 data-es="Sígueme en Redes" data-en="Follow Me">Sígueme en Redes</h4>
+                        <div class="social-icons">
+                            <a href="https://github.com" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://discord.com" target="_blank" class="social-btn"><i class="fa-brands fa-discord"></i></a>
+                            <a href="mailto:stephany.salas.labrada@gmail.com" class="social-btn"><i class="fa-solid fa-paper-plane"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps Integrado -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d112345.123456!2d-100.523!3d28.700!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865f8b0561bb5155%3A0xa193b2160cf1c0d!2sPiedras%20Negras%2C%20Coah.!5e0!3m2!1ses!2smx!4v1700000000000!5m2!1ses!2smx" 
+                            width="100%" 
+                            height="220" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Formulario de Contacto -->
+                <div class="contact-form-col">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name" data-es="Nombre Completo" data-en="Full Name">Nombre Completo</label>
+                            <input type="text" id="name" name="name" required placeholder="Tu nombre...">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-es="Correo Electrónico" data-en="Email Address">Correo Electrónico</label>
+                            <input type="email" id="email" name="email" required placeholder="tuemail@ejemplo.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" data-es="Asunto" data-en="Subject">Asunto</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Asunto del mensaje...">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-es="Mensaje" data-en="Message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" data-es="Enviar Mensaje" data-en="Send Message">Enviar Mensaje</button>
+                        <div id="form-status" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página / Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; <span id="current-year"></span> Stephany Michelle Salas Labrada. <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span></p>
+            <p class="footer-subtitle" data-es="Diseñado con HTML5, CSS3 y JavaScript Vanilla" data-en="Designed with HTML5, CSS3 and Vanilla JavaScript">
+                Diseñado con HTML5, CSS3 y JavaScript Vanilla
+            </p>
+        </div>
+    </footer>
+
+    <!-- JS Separado -->
+    <script src="script.js"></script>
+</body>
+</html>
